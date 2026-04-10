@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+data:
+  token_label: "sample-token-not-real"
+  password_hint: "not-a-password"

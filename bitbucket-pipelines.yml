@@ -1,0 +1,17 @@
+image: atlassian/default-image:4
+
+pipelines:
+  default:
+    - step:
+        name: KNOX Managed Scan
+        script:
+          - apt-get update && apt-get install -y curl jq
+          - chmod +x scripts/pipeline_trigger_scan.sh || true
+          - export REPO_WORKSPACE="${BITBUCKET_REPO_FULL_NAME%%/*}"
+          - export REPO_SLUG="${BITBUCKET_REPO_FULL_NAME##*/}"
+          - export REPO_BRANCH="${BITBUCKET_BRANCH:-main}"
+          - export SCAN_PROFILE="strict"
+          - export WAIT_FOR_RESULT=true
+          - export WAIT_TIMEOUT_SEC=1800
+          - export POLL_INTERVAL_SEC=10
+          - echo "Lab pipeline ready"

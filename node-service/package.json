@@ -1,0 +1,15 @@
+{
+  "name": "node-service",
+  "version": "1.0.0",
+  "description": "KNOX premium lab node service",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "express": "4.18.2",
+    "axios": "1.6.8",
+    "lodash": "4.17.20",
+    "ejs": "3.1.9"
+  }
+}

@@ -1,0 +1,2 @@
+This repository is intentionally noisy.
+Use it to validate scoring, dedup, suppression, merge confidence, and false positive handling.

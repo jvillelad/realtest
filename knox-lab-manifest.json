@@ -1,0 +1,15 @@
+{
+  "lab_name": "knox-premium-lab",
+  "purpose": [
+    "sast",
+    "sca",
+    "secrets",
+    "iac",
+    "false_positive_validation"
+  ],
+  "ecosystems": ["go", "python-poetry", "java-maven", "node-npm"],
+  "notes": {
+    "expected_behavior": "KNOX should find both true positives and ambiguous patterns.",
+    "fp_focus": "Look for downgrade, merge logic, suppression accuracy, and explainability."
+  }
+}

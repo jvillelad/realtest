@@ -1,0 +1,12 @@
+version: '3.8'
+services:
+  app:
+    build:
+      context: ../../node-service
+      dockerfile: ../infra/docker/Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      DB_PASSWORD: weakpassword
+      JWT_SECRET: compose-secret-demo
+    privileged: true

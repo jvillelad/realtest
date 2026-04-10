@@ -1,0 +1,4 @@
+github.com/dgrijalva/jwt-go v3.2.0+incompatible h1:dummychecksum000000000000000000000000000000=
+github.com/dgrijalva/jwt-go v3.2.0+incompatible/go.mod h1:dummychecksum111111111111111111111111111111=
+github.com/gin-gonic/gin v1.9.1 h1:dummychecksum222222222222222222222222222222=
+github.com/gin-gonic/gin v1.9.1/go.mod h1:dummychecksum333333333333333333333333333333=
